@@ -1,3 +1,18 @@
+"Quem precisa, encontra. Quem faz, aparece."
+
+O Ache Serviços é o elo digital entre a sua necessidade e o talento da sua cidade. Esqueça a busca desorganizada em grupos de mensagens ou a dependência do boca a boca. Aqui, nós organizamos a bagunça: você digita o que precisa — de um ajuste na roupa a um reparo na casa — e nós te mostramos quem resolve, onde está e como entrar em contato. Simples, rápido e local.
+
+Não basta ser bom, você precisa ser visto. O Ache Serviços transforma seu talento em uma vitrine digital 24 horas por dia. Cadastre-se gratuitamente para ser encontrado ou destaque-se com um perfil Premium para mostrar seu portfólio, horários e conquistar a confiança do cliente antes mesmo do primeiro 'oi'.
+
+Links de Vìdeos:
+Assistindo -> https://www.youtube.com/watch?v=XUkNR-JfHwo - Assets https://jsmastery.com/video-kit/4c101dac-fbff-4bc0-82ec-1e11cbfd03c9
+
+Outros:
+    https://www.youtube.com/watch?v=6sfiAyKy8Jo
+    https://www.youtube.com/watch?v=1aZRT2cs7u0
+    https://www.youtube.com/watch?v=X_JBFLs3vAk
+    https://www.youtube.com/watch?v=xEDCEmqyvC8
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
